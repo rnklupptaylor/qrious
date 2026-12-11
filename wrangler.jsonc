@@ -6,7 +6,7 @@
   },
   "workers_dev": true,
   // Own address; the workers.dev address above keeps working.
-  "routes": [{ "pattern": "qrious.tinymatter.org", "custom_domain": true }],
+  "routes": [{ "pattern": "qrious.tinymatter.app", "custom_domain": true }],
   "preview_urls": true,
   "previews": {}
 }

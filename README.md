@@ -4,7 +4,7 @@ Qrious is an open browser app for learning how particle size, shape and size dis
 
 | Branch | Address |
 | --- | --- |
-| `main` | https://qrious.tinymatter.org/ |
+| `main` | https://qrious.tinymatter.app/ |
 | `dev` | https://dev-qrious.ipt-apps.workers.dev/ |
 
 ## Build and check
